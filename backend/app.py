@@ -125,6 +125,7 @@ def health():
 @app.route('/api/register', methods=['POST'])
 def register():
     data = request.get_json(silent=True) or {}
+    # Valida dados recebidos
     name = (data.get('name') or '').strip()
     email = (data.get('email') or '').strip().lower()
     password = data.get('password') or ''
@@ -153,6 +154,7 @@ def register():
 @app.route('/api/login', methods=['POST'])
 def login():
     data = request.get_json(silent=True) or {}
+    # Valida dados recebidos
     email = (data.get('email') or '').strip().lower()
     password = data.get('password') or ''
 
@@ -243,6 +245,7 @@ def create_curriculo():
         return error, status
 
     data = request.get_json(silent=True) or {}
+    # Valida dados recebidos
     title = (data.get('title') or '').strip()
     nome = (data.get('nome') or '').strip()
     email = (data.get('email') or '').strip()
@@ -313,6 +316,7 @@ def update_curriculo(curriculo_id):
         return error, status
 
     data = request.get_json(silent=True) or {}
+    # Valida dados recebidos
     title = (data.get('title') or '').strip()
     nome = (data.get('nome') or '').strip()
     email = (data.get('email') or '').strip()
@@ -389,3 +393,4 @@ def delete_curriculo(curriculo_id):
 if __name__ == '__main__':
     init_db()
     app.run(debug=True)
+
