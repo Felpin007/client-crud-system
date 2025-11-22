@@ -192,7 +192,7 @@ export default function App() {
             <label>Email</label>
             <input name="email" type="email" required placeholder="voce@email.com" />
             <label>Senha</label>
-            <input name="password" type="password" required placeholder="********" />
+            <input name="password" type="password" required placeholder="Min. 8 caracteres" />
             <div className="actions">
               <button className="primary" type="submit" disabled={loading}>Cadastrar</button>
             </div>
@@ -202,7 +202,7 @@ export default function App() {
             <label>Email</label>
             <input name="email" type="email" required placeholder="voce@email.com" />
             <label>Senha</label>
-            <input name="password" type="password" required placeholder="********" />
+            <input name="password" type="password" required placeholder="Min. 8 caracteres" />
             <div className="actions">
               <button className="primary" type="submit" disabled={loading}>Login</button>
             </div>
@@ -292,3 +292,4 @@ export default function App() {
     </div>
   );
 }
+
